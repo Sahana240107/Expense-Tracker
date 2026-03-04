@@ -1,0 +1,8 @@
+[
+  { "id": 1, "title": "Dinner with friends", "amount": 1200, "category": "Food", "date": "2026-02-22" },
+  { "id": 2, "title": "Uber ride", "amount": 280, "category": "Transport", "date": "2026-02-23" },
+  { "id": 3, "title": "Netflix", "amount": 649, "category": "Entertainment", "date": "2026-02-20" },
+  { "id": 4, "title": "Groceries", "amount": 1850, "category": "Food", "date": "2026-02-24" },
+  { "id": 5, "title": "Electricity bill", "amount": 1100, "category": "Bills", "date": "2026-02-18" },
+  { "id": 6, "title": "Gym membership", "amount": 999, "category": "Health", "date": "2026-02-10" }
+]
